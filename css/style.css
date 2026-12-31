@@ -1731,3 +1731,13 @@ a {
     border-radius: 50%;
     display: block;
 }
+/* ==============================
+   ACCESSIBILITY: KEYBOARD FOCUS
+================================= */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 4px;
+    border-radius: 5px;
+}
